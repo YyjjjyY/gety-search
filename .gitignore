@@ -1,0 +1,8 @@
+/data.json
+/交接记录.md
+/.env
+/.env.*
+/dist/
+/node_modules/
+/*.zip
+/*.log

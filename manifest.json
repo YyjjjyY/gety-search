@@ -1,0 +1,9 @@
+{
+  "id": "gety-search",
+  "name": "Gety Search",
+  "version": "0.5.8",
+  "minAppVersion": "1.11.4",
+  "description": "Search your local Gety index and open the original files.",
+  "author": "YjY",
+  "isDesktopOnly": true
+}
